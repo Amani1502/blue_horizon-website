@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blue Horizon Beach Resort &amp; Villas | Luxury by the Sea</title>
+<meta name="description" content="Blue Horizon Beach Resort & Villas – sea-view rooms, private pool villas, beachside dining, 360° virtual tour and easy enquiries on WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="loader" id="loader"><div><span class="loader-logo">BLUE HORIZON</span><small>BEACH RESORT &amp; VILLAS</small><i></i></div></div>
+<div class="progress" id="progress"></div>
+
+<div class="topbar">🌴 A PRIVATE COASTAL ESCAPE &nbsp;·&nbsp; <a href="tel:+917893638990">+91 78936 38990</a></div>
+
+<!-- ================= HEADER ================= -->
+<header id="header">
+  <nav class="nav">
+    <a href="#home" class="brand">BLUE HORIZON<small>BEACH RESORT &amp; VILLAS</small></a>
+    <div class="navlinks" id="navlinks">
+      <a href="#about">Resort</a>
+      <a href="#rooms">Stay</a>
+      <a href="#views">Views</a>
+      <a href="#dining">Food</a>
+      <a href="#experiences">Experiences</a>
+      <a href="#tour">360° Tour</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#contact">Contact</a>
+      <span class="auth-slot" id="authSlot"><button class="btn gold sm" id="loginBtn" type="button">Guest Login</button></span>
+      <a href="#enquiry" class="btn sm">Book / Enquire</a>
+    </div>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
+  </nav>
+</header>
+
+<main>
+<!-- ================= HERO ================= -->
+<section class="hero" id="home">
+  <div class="hero-media">
+    <img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&amp;fit=crop&amp;w=2000&amp;q=80" alt="Blue Horizon beach resort">
+    <video autoplay muted loop playsinline><source src="assets/resort-drone.mp4" type="video/mp4"></video>
+      </div>
+  <div class="hero-content">
+    <div class="eyebrow">A world away from the everyday</div>
+    <h1>Find your own<br><em>blue horizon.</em></h1>
+    <p>Sea-view rooms, private pool villas, fresh coastal food and slow, sun-soaked days. Tell us your dates and we'll take care of the rest.</p>
+    <div class="hero-actions">
+      <a href="#rooms" class="btn gold">Explore our stays</a>
+      <a href="#tour" class="btn outline">Take the 360° tour</a>
+    </div>
+  </div>
+  <div class="hero-bottom"><span>Rooms · Villas · Dining</span><span>Stay · Explore · Unwind</span></div>
+</section>
+
+<!-- quick availability strip -->
+<form class="strip" id="stripForm">
+  <div class="field"><label for="sIn">Check in</label><input id="sIn" type="date" required></div>
+  <div class="field"><label for="sOut">Check out</label><input id="sOut" type="date" required></div>
+  <div class="field"><label for="sGuests">Guests</label>
+    <select id="sGuests"><option value="1" >1 guest</option><option value="2" selected>2 guests</option><option value="3" >3 guests</option><option value="4" >4 guests</option><option value="5" >5 guests</option><option value="6+" >6+ guests</option></select></div>
+  <div class="field"><label for="sRoom">Stay</label>
+    <select id="sRoom"><option>Deluxe Room</option><option>Ocean View Suite</option><option>Private Pool Villa</option></select></div>
+  <button class="btn" type="submit">Check availability ↗</button>
+</form>
+
+<!-- ================= ABOUT ================= -->
+<section class="section" id="about">
+  <div class="inner two">
+    <div class="about-photo reveal-left"><img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&amp;fit=crop&amp;w=1100&amp;q=80" alt="Resort pool and building"></div>
+    <div class="reveal-right">
+      <div class="kicker">Welcome to Blue Horizon</div>
+      <h2>Where every stay<br>feels like a discovery.</h2>
+      <p class="lead">Thoughtfully designed rooms, private villas and warm, genuine hospitality – right on the beach. Whether it's a honeymoon, a family holiday or a quiet weekend, we make it effortless.</p>
+      <ul class="ticks">
+        <li>Sea-view rooms &amp; private pool villas</li>
+        <li>Multi-cuisine restaurant &amp; beachside grill</li>
+        <li>Infinity pool, spa and water sports</li>
+        <li>Free Wi-Fi, parking and 24×7 front desk</li>
+      </ul>
+      <a href="#enquiry" class="btn">Send an enquiry ↗</a>
+    </div>
+  </div>
+  <div class="inner stats">
+    <div class="stat reveal"><b data-count="30">0</b><span>Rooms &amp; villas</span></div>
+    <div class="stat reveal d1"><b data-count="4">0</b><span>Resort views</span></div>
+    <div class="stat reveal d2"><b data-count="50">0</b><span>Menu dishes</span></div>
+    <div class="stat reveal d3"><b data-count="24">0</b><span>Hours service</span></div>
+  </div>
+</section>
+
+<!-- ================= ROOMS ================= -->
+<section class="section light" id="rooms">
+  <div class="inner">
+    <div class="head reveal"><div class="kicker">Stay your way</div><h2>Rooms made for unwinding.</h2>
+      <p>Pick a stay to see its photos and amenities, or send an enquiry right away.</p></div>
+    <div class="room-grid">
+          <article class="room reveal ">
+        <div class="room-img"><img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?auto=format&amp;fit=crop&amp;w=1000&amp;q=80" alt="Deluxe Room"><span class="label">Relax &amp; recharge</span></div>
+        <div class="room-info">
+          <h3>Deluxe Room</h3>
+          <p>A warm, comfortable retreat with a king bed, garden-facing balcony and a calm, airy feel.</p>
+          <div class="chips"><span>King bed</span><span>Air conditioning</span><span>Balcony</span><span>Smart TV</span></div>
+          <div class="room-meta"><span>👥 2 guests</span><span>📐 32 m²</span></div>
+          <div class="room-price">From <b>₹3,500</b> / night <small>(sample price)</small></div>
+          <div class="room-actions">
+            <button class="btn sm" type="button" data-room-view="0">View photos</button>
+            <button class="btn gold sm" type="button" data-choose-room="Deluxe Room">Enquire</button>
+          </div>
+        </div>
+      </article>
+          <article class="room reveal d1">
+        <div class="room-img"><img src="https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&amp;fit=crop&amp;w=1000&amp;q=80" alt="Ocean View Suite"><span class="label">A little more luxury</span></div>
+        <div class="room-info">
+          <h3>Ocean View Suite</h3>
+          <p>A generous suite with a living area and a private balcony that looks straight onto the sea.</p>
+          <div class="chips"><span>Sea-facing balcony</span><span>Living area</span><span>Bathtub</span><span>Mini bar</span></div>
+          <div class="room-meta"><span>👥 2–3 guests</span><span>📐 48 m²</span></div>
+          <div class="room-price">From <b>₹6,500</b> / night <small>(sample price)</small></div>
+          <div class="room-actions">
+            <button class="btn sm" type="button" data-room-view="1">View photos</button>
+            <button class="btn gold sm" type="button" data-choose-room="Ocean View Suite">Enquire</button>
+          </div>
+        </div>
+      </article>
+          <article class="room reveal d2">
+        <div class="room-img"><img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&amp;fit=crop&amp;w=1000&amp;q=80" alt="Private Pool Villa"><span class="label">Your private escape</span></div>
+        <div class="room-info">
+          <h3>Private Pool Villa</h3>
+          <p>Your own villa with a private pool, garden and open-air dining deck for a truly exclusive stay.</p>
+          <div class="chips"><span>Private pool</span><span>Garden &amp; deck</span><span>2 bedrooms</span><span>Butler service</span></div>
+          <div class="room-meta"><span>👥 2–5 guests</span><span>📐 110 m²</span></div>
+          <div class="room-price">From <b>₹12,000</b> / night <small>(sample price)</small></div>
+          <div class="room-actions">
+            <button class="btn sm" type="button" data-room-view="2">View photos</button>
+            <button class="btn gold sm" type="button" data-choose-room="Private Pool Villa">Enquire</button>
+          </div>
+        </div>
+      </article>
+        </div>
+  </div>
+</section>
+
+<!-- ================= VIEWS ================= -->
+<section class="section dark" id="views">
+  <div class="inner">
+    <div class="head reveal"><div class="kicker">Choose your view</div><h2>Every window has a story.</h2>
+      <p>From sunrise over the sea to golden-hour on the deck – see what you'll wake up to.</p></div>
+    <div class="tabs reveal" id="viewTabs">
+      <button type="button" class="tab active" data-view="0">Sea View</button><button type="button" class="tab " data-view="1">Pool View</button><button type="button" class="tab " data-view="2">Garden View</button><button type="button" class="tab " data-view="3">Sunset Deck</button>    </div>
+    <div class="view-stage reveal" id="viewStage">
+      <img id="viewImg" src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&amp;fit=crop&amp;w=1600&amp;q=80" alt="Sea View">
+      <div class="view-copy"><h3 id="viewTitle">Wake up to the sea</h3><p id="viewText">Open your curtains to endless blue. Sea-view suites and the beachfront deck face the sunrise, with the sound of waves all day.</p>
+        <button class="btn gold" type="button" id="viewEnquire">Enquire for this view ↗</button></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= DINING ================= -->
+<section class="section" id="dining">
+  <div class="inner">
+    <div class="head reveal"><div class="kicker">Taste of the coast</div><h2>Food &amp; dining.</h2>
+      <p>Fresh seafood, Andhra specials and global favourites – cooked by our chefs, served by the sea.</p></div>
+
+    <div class="carousel reveal" id="foodCarousel">
+      <div class="car-track">
+                <div class="car-slide"><img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Coastal Seafood Platter"><div class="car-copy"><h3>Coastal Seafood Platter</h3><p>Grilled fish, prawns and calamari with lemon-garlic butter.</p></div></div>
+                <div class="car-slide"><img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Andhra Spicy Specials"><div class="car-copy"><h3>Andhra Spicy Specials</h3><p>Authentic Andhra curries, biryani and gongura classics.</p></div></div>
+                <div class="car-slide"><img src="https://images.unsplash.com/photo-1482049016688-2d3e1b311543?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Sunrise Breakfast"><div class="car-copy"><h3>Sunrise Breakfast</h3><p>Fresh fruit, dosa, idli, eggs and baked goods every morning.</p></div></div>
+                <div class="car-slide"><img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Beachside Grill"><div class="car-copy"><h3>Beachside Grill</h3><p>Charcoal grills and live BBQ evenings on the sand.</p></div></div>
+                <div class="car-slide"><img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Chef&#039;s Dinner"><div class="car-copy"><h3>Chef&#039;s Dinner</h3><p>Candle-lit dinners at the restaurant or on your villa deck.</p></div></div>
+              </div>
+      <button class="car-btn prev" type="button" aria-label="Previous">‹</button>
+      <button class="car-btn next" type="button" aria-label="Next">›</button>
+      <div class="car-dots"></div>
+    </div>
+
+    <div class="menu-box reveal">
+      <div class="tabs" id="menuTabs">
+        <button type="button" class="tab active" data-menu="0">Breakfast</button><button type="button" class="tab " data-menu="1">Lunch</button><button type="button" class="tab " data-menu="2">Dinner</button><button type="button" class="tab " data-menu="3">Seafood</button><button type="button" class="tab " data-menu="4">Drinks</button>      </div>
+            <div class="menu-panel active" data-panel="0">
+                <div class="dish"><span class="dot veg" title="Vegetarian"></span>
+          <div><b>Idli, Vada &amp; Sambar</b><small>Soft idlis with crisp vada, sambar and chutneys</small></div><em>₹180</em></div>
+                <div class="dish"><span class="dot veg" title="Vegetarian"></span>
+          <div><b>Masala Dosa</b><small>Crisp dosa with potato masala and coconut chutney</small></div><em>₹200</em></div>
+                <div class="dish"><span class="dot nonveg" title="Non-vegetarian"></span>
+          <div><b>Continental Breakfast</b><small>Eggs your way, toast, sausage, juice and fruit</small></div><em>₹350</em></div>
+                <div class="dish"><span class="dot veg" title="Vegetarian"></span>
+          <div><b>Fresh Fruit Bowl</b><small>Seasonal tropical fruit with honey and mint</small></div><em>₹220</em></div>
+              </div>
+            <div class="menu-panel " data-panel="1">
+                <div class="dish"><span class="dot veg" title="Vegetarian"></span>
+          <div><b>Andhra Veg Meals</b><small>Rice, dal, three curries, pulusu, pickle, papad, curd</small></div><em>₹320</em></div>
+                <div class="dish"><span class="dot nonveg" title="Non-vegetarian"></span>
+          <div><b>Chicken Biryani</b><small>Dum biryani with raita and mirchi ka salan</small></div><em>₹420</em></div>
+                <div class="dish"><span class="dot nonveg" title="Non-vegetarian"></span>
+          <div><b>Gongura Mutton</b><small>Slow-cooked mutton with tangy gongura leaves</small></div><em>₹620</em></div>
+                <div class="dish"><span class="dot veg" title="Vegetarian"></span>
+          <div><b>Paneer Butter Masala</b><small>Creamy tomato gravy with soft paneer, naan or rice</small></div><em>₹380</em></div>
+              </div>
+            <div class="menu-panel " data-panel="2">
+                <div class="dish"><span class="dot nonveg" title="Non-vegetarian"></span>
+          <div><b>Tandoori Platter</b><small>Chicken tikka, seekh kebab and fish tikka</small></div><em>₹650</em></div>
+                <div class="dish"><span class="dot veg" title="Vegetarian"></span>
+          <div><b>Veg Kofta Curry</b><small>Soft kofta in a rich cashew gravy</small></div><em>₹360</em></div>
+                <div class="dish"><span class="dot nonveg" title="Non-vegetarian"></span>
+          <div><b>Garlic Butter Prawns</b><small>Juicy prawns pan-tossed with garlic and herbs</small></div><em>₹720</em></div>
+                <div class="dish"><span class="dot veg" title="Vegetarian"></span>
+          <div><b>Wood-fired Pizza</b><small>Margherita or farmhouse, baked fresh</small></div><em>₹450</em></div>
+              </div>
+            <div class="menu-panel " data-panel="3">
+                <div class="dish"><span class="dot nonveg" title="Non-vegetarian"></span>
+          <div><b>Grilled Lobster</b><small>Half lobster with lemon butter and herbs</small></div><em>₹1,850</em></div>
+                <div class="dish"><span class="dot nonveg" title="Non-vegetarian"></span>
+          <div><b>Fish Fry (Pomfret)</b><small>Masala-marinated whole pomfret, shallow fried</small></div><em>₹780</em></div>
+                <div class="dish"><span class="dot nonveg" title="Non-vegetarian"></span>
+          <div><b>Crab Masala</b><small>Coastal-style crab in a spicy coconut gravy</small></div><em>₹890</em></div>
+                <div class="dish"><span class="dot nonveg" title="Non-vegetarian"></span>
+          <div><b>Prawn Pulao</b><small>Fragrant rice cooked with fresh prawns</small></div><em>₹560</em></div>
+              </div>
+            <div class="menu-panel " data-panel="4">
+                <div class="dish"><span class="dot veg" title="Vegetarian"></span>
+          <div><b>Fresh Coconut Water</b><small>Straight from the tree</small></div><em>₹90</em></div>
+                <div class="dish"><span class="dot veg" title="Vegetarian"></span>
+          <div><b>Mango Smoothie</b><small>Thick alphonso mango with yoghurt</small></div><em>₹180</em></div>
+                <div class="dish"><span class="dot veg" title="Vegetarian"></span>
+          <div><b>Virgin Mojito</b><small>Mint, lime and sparkling soda</small></div><em>₹200</em></div>
+                <div class="dish"><span class="dot veg" title="Vegetarian"></span>
+          <div><b>Filter Coffee</b><small>Traditional South Indian filter coffee</small></div><em>₹90</em></div>
+              </div>
+            <div class="timings">
+        <div><b>Breakfast</b><span>7:30 AM – 10:30 AM</span></div><div><b>Lunch</b><span>12:30 PM – 3:30 PM</span></div><div><b>Evening snacks</b><span>4:30 PM – 6:30 PM</span></div><div><b>Dinner</b><span>7:30 PM – 11:00 PM</span></div>      </div>
+      <p class="note">🟢 Veg &nbsp; 🔴 Non-veg &nbsp;·&nbsp; Sample menu &amp; prices. Choose a meal plan in the enquiry form, or ask for a custom menu for groups and events.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= EXPERIENCES ================= -->
+<section class="section dark" id="experiences">
+  <div class="inner">
+    <div class="head reveal"><div class="kicker">Make the most of your stay</div><h2>Little moments. Lasting memories.</h2></div>
+    <div class="exp-grid">
+            <article class="exp reveal "><img src="https://images.unsplash.com/photo-1575429198097-0414ec08e8cd?auto=format&amp;fit=crop&amp;w=1000&amp;q=80" alt="Infinity Pool"><div><h3>Infinity Pool</h3><p>Swim, float and sip. Open 7 AM to 9 PM.</p></div></article>
+            <article class="exp reveal d1"><img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&amp;fit=crop&amp;w=1000&amp;q=80" alt="Ayurveda Spa"><div><h3>Ayurveda Spa</h3><p>Massages and rituals to melt the day away.</p></div></article>
+            <article class="exp reveal d2"><img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&amp;fit=crop&amp;w=1000&amp;q=80" alt="Beach &amp; Water Sports"><div><h3>Beach &amp; Water Sports</h3><p>Kayaks, paddle boards and sunrise beach walks.</p></div></article>
+            <article class="exp reveal "><img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&amp;fit=crop&amp;w=1000&amp;q=80" alt="Candle-lit Dining"><div><h3>Candle-lit Dining</h3><p>Private dinners on the sand or your villa deck.</p></div></article>
+            <article class="exp reveal d1"><img src="https://images.unsplash.com/photo-1520454974749-611b7248ffdb?auto=format&amp;fit=crop&amp;w=1000&amp;q=80" alt="Bonfire Nights"><div><h3>Bonfire Nights</h3><p>Live music, grills and stars on the beach.</p></div></article>
+            <article class="exp reveal d2"><img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&amp;fit=crop&amp;w=1000&amp;q=80" alt="Events &amp; Weddings"><div><h3>Events &amp; Weddings</h3><p>Beachfront ceremonies, parties and corporate retreats.</p></div></article>
+          </div>
+  </div>
+</section>
+
+<!-- ================= 360 TOUR ================= -->
+<section class="section" id="tour">
+  <div class="inner">
+    <div class="head reveal"><div class="kicker">Explore before you arrive</div><h2>360° virtual tour.</h2>
+      <p>Drag to look around the beach, pool and sunset deck. Scroll or pinch to zoom.</p></div>
+    <div class="tour reveal" id="tourBox">
+      <canvas id="pano" width="960" height="540"></canvas>
+      <div class="tour-ui">
+        <button class="chip active" data-scene="beach" type="button">🏖 Beach</button>
+        <button class="chip" data-scene="pool" type="button">🏊 Pool</button>
+        <button class="chip" data-scene="sunset" type="button">🌅 Sunset deck</button>
+        <button class="chip active" id="autoBtn" type="button">⏯ Auto-rotate</button>
+        <button class="chip" id="fsBtn" type="button">⛶ Full screen</button>
+      </div>
+      <div class="tour-hint">✋ Drag to look around</div>
+    </div>
+    <p class="note center">This is an illustrated demo tour. Save real 360° photos as <code>assets/beach.jpg</code>, <code>assets/pool.jpg</code>, <code>assets/sunset.jpg</code> (equirectangular) and they load automatically.</p>
+  </div>
+</section>
+
+<!-- ================= GALLERY ================= -->
+<section class="section light" id="gallery">
+  <div class="inner">
+    <div class="head reveal"><div class="kicker">A glimpse of your stay</div><h2>Gallery.</h2></div>
+    <div class="filters reveal" id="galFilters">
+      <button class="chip dark active" data-f="all" type="button">All</button><button class="chip dark" data-f="resort" type="button">Resort</button><button class="chip dark" data-f="rooms" type="button">Rooms</button><button class="chip dark" data-f="dining" type="button">Dining</button><button class="chip dark" data-f="views" type="button">Views</button>
+    </div>
+    <div class="gallery" id="galGrid">
+      <figure data-c="resort"><img loading="lazy" src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&amp;fit=crop&amp;w=1000&amp;q=80" alt="Resort life"><figcaption>Resort life</figcaption></figure><figure data-c="rooms"><img loading="lazy" src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?auto=format&amp;fit=crop&amp;w=1000&amp;q=80" alt="Restful rooms"><figcaption>Restful rooms</figcaption></figure><figure data-c="resort"><img loading="lazy" src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&amp;fit=crop&amp;w=1000&amp;q=80" alt="Private villas"><figcaption>Private villas</figcaption></figure><figure data-c="dining"><img loading="lazy" src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&amp;fit=crop&amp;w=1000&amp;q=80" alt="Dining moments"><figcaption>Dining moments</figcaption></figure><figure data-c="views"><img loading="lazy" src="https://images.unsplash.com/photo-1575429198097-0414ec08e8cd?auto=format&amp;fit=crop&amp;w=1000&amp;q=80" alt="Poolside calm"><figcaption>Poolside calm</figcaption></figure><figure data-c="views"><img loading="lazy" src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&amp;fit=crop&amp;w=1000&amp;q=80" alt="The beach"><figcaption>The beach</figcaption></figure><figure data-c="rooms"><img loading="lazy" src="https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&amp;fit=crop&amp;w=1000&amp;q=80" alt="Ocean View Suite"><figcaption>Ocean View Suite</figcaption></figure><figure data-c="dining"><img loading="lazy" src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&amp;fit=crop&amp;w=1000&amp;q=80" alt="Fresh seafood"><figcaption>Fresh seafood</figcaption></figure><figure data-c="resort"><img loading="lazy" src="https://images.unsplash.com/photo-1540541338287-41700207dee6?auto=format&amp;fit=crop&amp;w=1000&amp;q=80" alt="Time to unwind"><figcaption>Time to unwind</figcaption></figure><figure data-c="views"><img loading="lazy" src="https://images.unsplash.com/photo-1520454974749-611b7248ffdb?auto=format&amp;fit=crop&amp;w=1000&amp;q=80" alt="Sunset deck"><figcaption>Sunset deck</figcaption></figure><figure data-c="resort"><img loading="lazy" src="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?auto=format&amp;fit=crop&amp;w=1000&amp;q=80" alt="Garden walkways"><figcaption>Garden walkways</figcaption></figure><figure data-c="rooms"><img loading="lazy" src="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?auto=format&amp;fit=crop&amp;w=1000&amp;q=80" alt="Cosy bedrooms"><figcaption>Cosy bedrooms</figcaption></figure>    </div>
+  </div>
+</section>
+
+<!-- ================= REVIEWS ================= -->
+<section class="section testi">
+  <div class="inner">
+    <div class="kicker center">Guest love</div>
+    <div class="quotes" id="quotes">
+      <blockquote class="show"><p>“Waking up to the sound of waves and having breakfast by the pool – pure bliss. The staff treated us like family.”</p><cite>Sample review · Honeymoon stay</cite></blockquote><blockquote class=""><p>“The seafood dinner on the beach was the best meal of our trip. Rooms were spotless and the views are unreal.”</p><cite>Sample review · Family holiday</cite></blockquote><blockquote class=""><p>“Booked the private pool villa for our anniversary. Everything was perfect, from the decoration to the service.”</p><cite>Sample review · Anniversary</cite></blockquote>    </div>
+    <div class="dots" id="quoteDots"></div>
+  </div>
+</section>
+
+<!-- ================= ENQUIRY ================= -->
+<section class="section" id="enquiry">
+  <div class="inner">
+    <div class="head reveal"><div class="kicker">Plan your escape</div><h2>Book or enquire.</h2>
+      <p>Fill in your details and tap send – WhatsApp opens with your enquiry already written. Just press Send and our team will reply with availability and rates.</p></div>
+    <div class="enq-layout">
+      <aside class="enq-aside reveal-left">
+        <div class="kicker">Blue Horizon Beach Resort</div>
+        <h3>Your next stay starts with a message.</h3>
+        <div class="contact-line"><span>📞</span><div><b>Call / WhatsApp</b><a href="tel:+917893638990">+91 78936 38990</a></div></div>
+        <div class="contact-line"><span>✉️</span><div><b>Email</b><a href="mailto:stay@bluehorizon.example">stay@bluehorizon.example</a></div></div>
+        <div class="contact-line"><span>📍</span><div><b>Address</b>Beach Road, Your Town, Andhra Pradesh, India</div></div>
+        <div class="contact-line"><span>🕘</span><div><b>Check-in / out</b>Check-in 12:00 PM · Check-out 11:00 AM</div></div>
+        <div class="lock-note" id="lockNote"><b>Sign in to send an enquiry.</b><br>It only takes a few seconds – just your name and mobile number.<br><button class="btn gold sm" type="button" data-open-login>Guest sign-in</button></div>
+      </aside>
+
+      <div class="reveal-right">
+        <form class="enq-form" id="enqForm" novalidate>
+          <div class="field"><label for="eName">Full name</label><input id="eName" name="name" required maxlength="80" placeholder="Your full name" autocomplete="name"></div>
+          <div class="field"><label for="ePhone">Mobile number</label><input id="ePhone" name="phone" required inputmode="tel" placeholder="98765 43210" autocomplete="tel"></div>
+          <div class="field"><label for="eIn">Check-in date</label><input id="eIn" name="checkin" type="date" required></div>
+          <div class="field"><label for="eOut">Check-out date</label><input id="eOut" name="checkout" type="date" required></div>
+          <div class="field"><label for="eGuests">Guests</label>
+            <select id="eGuests" name="guests"><option value="1" >1 guest</option><option value="2" selected>2 guests</option><option value="3" >3 guests</option><option value="4" >4 guests</option><option value="5" >5 guests</option><option value="6+" >6+ guests</option></select></div>
+          <div class="field"><label for="eRoom">Stay</label>
+            <select id="eRoom" name="room"><option>Deluxe Room</option><option>Ocean View Suite</option><option>Private Pool Villa</option></select></div>
+          <div class="field"><label for="eMeal">Meal plan</label>
+            <select id="eMeal" name="meal"><option>Room only</option><option>Breakfast included</option><option>Breakfast + Dinner</option><option>All meals included</option></select></div>
+          <div class="field"><label for="eEmail">Email (optional)</label><input id="eEmail" name="email" type="email" placeholder="you@example.com" autocomplete="email"></div>
+          <div class="field full"><label for="eMsg">Special requests</label><textarea id="eMsg" name="message" maxlength="1000" placeholder="Anniversary decoration, airport pickup, food preferences…"></textarea></div>
+          <div class="full">
+            <button class="btn block" type="submit" id="enqBtn">Send enquiry on WhatsApp ↗</button>
+            <div class="status" id="enqStatus" role="status"></div>
+            <p class="note">By sending, you agree that we may contact you on this number about your enquiry.</p>
+          </div>
+        </form>
+        <div class="success-box" id="successBox" hidden>
+          <div class="tick">✓</div>
+          <h3>Enquiry received!</h3>
+          <p>Your reference: <b id="refCode">—</b></p>
+          <p id="waLine"></p>
+          <a class="btn gold" id="waBtn" href="#" target="_blank" rel="noopener" hidden>Send on WhatsApp now ↗</a>
+          <button class="btn sm outline-dark" type="button" id="againBtn">Send another enquiry</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CONTACT / MAP ================= -->
+<section class="section dark" id="contact">
+  <div class="inner two">
+    <div class="reveal-left">
+      <div class="kicker">Find us</div><h2>Come visit.</h2>
+      <p class="lead">Beach Road, Your Town, Andhra Pradesh, India</p>
+      <p class="lead">📞 <a href="tel:+917893638990">+91 78936 38990</a><br>✉️ <a href="mailto:stay@bluehorizon.example">stay@bluehorizon.example</a></p>
+      <a class="btn gold" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Beach%20Road%2C%20Visakhapatnam">Get directions ↗</a>
+    </div>
+    <div class="map reveal-right"><iframe title="Resort location map" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Beach%20Road%2C%20Visakhapatnam&output=embed"></iframe></div>
+  </div>
+</section>
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+  <div class="footer-main">
+    <div><a href="#home" class="brand">BLUE HORIZON<small>BEACH RESORT &amp; VILLAS</small></a>
+      <p>Sea-view rooms, private villas and beachside dining. Your calm, sun-soaked escape.</p></div>
+    <div class="flinks"><b>Explore</b><a href="#rooms">Rooms &amp; Villas</a><a href="#views">Views</a><a href="#dining">Food</a><a href="#tour">360° Tour</a><a href="#gallery">Gallery</a></div>
+    <div class="flinks"><b>Contact</b><a href="tel:+917893638990">+91 78936 38990</a><a href="mailto:stay@bluehorizon.example">stay@bluehorizon.example</a><span>Beach Road, Your Town, Andhra Pradesh, India</span></div>
+  </div>
+  <div class="copyright"><span>© <span id="year"></span> Blue Horizon Beach Resort &amp; Villas</span><span>Sea-view rooms · Villas · Dining</span></div>
+</footer>
+
+<a class="wa-float" id="waFloat" href="#" target="_blank" rel="noopener" aria-label="Chat on WhatsApp" title="Chat on WhatsApp">💬</a>
+<button class="to-top" id="toTop" aria-label="Back to top" type="button">↑</button>
+<div class="toast" id="toast" role="status"></div>
+
+<!-- ============ LOGIN / SIGN-UP MODAL ============ -->
+<div class="modal" id="authModal" role="dialog" aria-modal="true" aria-labelledby="authTitle">
+  <div class="modal-card narrow">
+    <button class="close" type="button" data-close aria-label="Close">×</button>
+    <div class="kicker">Guest access</div>
+    <h3 id="authTitle">Guest sign-in</h3>
+    <p class="note" style="margin:0 0 16px">Enter your name and mobile number. WhatsApp will open so you can say hello to the resort.</p>
+    <form id="loginForm" class="modal-form" novalidate>
+      <div class="field"><label for="rName">Full name</label><input id="rName" name="name" required maxlength="80" autocomplete="name"></div>
+      <div class="field"><label for="rPhone">Mobile number</label><input id="rPhone" name="phone" inputmode="tel" required placeholder="98765 43210" autocomplete="tel"></div>
+      <button class="btn gold block" type="submit">Sign in &amp; open WhatsApp ↗</button>
+    </form>
+    <div class="status" id="authStatus" role="status"></div>
+  </div>
+</div>
+
+<!-- ============ ROOM PHOTOS MODAL ============ -->
+<div class="modal" id="roomModal" role="dialog" aria-modal="true" aria-label="Room details">
+  <div class="modal-card wide">
+    <button class="close" type="button" data-close aria-label="Close">×</button>
+    <div class="kicker">Accommodation</div><h3 id="rmTitle"></h3>
+    <p id="rmDesc" class="lead"></p>
+    <div class="chips" id="rmAmen"></div>
+    <div class="photo-grid" id="rmPhotos"></div>
+    <div class="modal-actions"><span id="rmPrice"></span><button class="btn gold" type="button" id="rmEnquire">Enquire for this stay ↗</button></div>
+  </div>
+</div>
+
+<!-- ============ LIGHTBOX ============ -->
+<div class="lightbox" id="lightbox"><button class="lb-close" type="button" aria-label="Close">×</button><button class="lb-nav lb-prev" type="button" aria-label="Previous">‹</button><img alt=""><p></p><button class="lb-nav lb-next" type="button" aria-label="Next">›</button></div>
+
+<script>
+window.SITE = {
+  owner: "917893638990",
+  rooms: [{"name":"Deluxe Room","tag":"Relax & recharge","price":3500,"guests":"2 guests","size":"32 m²","desc":"A warm, comfortable retreat with a king bed, garden-facing balcony and a calm, airy feel.","amenities":["King bed","Air conditioning","Balcony","Smart TV","Free Wi-Fi","Tea & coffee maker"],"photos":["https://images.unsplash.com/photo-1611892440504-42a792e24d32?auto=format&fit=crop&w=1000&q=80","https://images.unsplash.com/photo-1631049307264-da0ec9d70304?auto=format&fit=crop&w=1000&q=80","https://images.unsplash.com/photo-1618773928121-c32242e63f39?auto=format&fit=crop&w=1000&q=80","https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=1000&q=80"]},{"name":"Ocean View Suite","tag":"A little more luxury","price":6500,"guests":"2–3 guests","size":"48 m²","desc":"A generous suite with a living area and a private balcony that looks straight onto the sea.","amenities":["Sea-facing balcony","Living area","Bathtub","Mini bar","Free Wi-Fi","Breakfast in room"],"photos":["https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=1000&q=80","https://images.unsplash.com/photo-1582719508461-905c673771fd?auto=format&fit=crop&w=1000&q=80","https://images.unsplash.com/photo-1578683010236-d716f9a3f461?auto=format&fit=crop&w=1000&q=80","https://images.unsplash.com/photo-1540541338287-41700207dee6?auto=format&fit=crop&w=1000&q=80"]},{"name":"Private Pool Villa","tag":"Your private escape","price":12000,"guests":"2–5 guests","size":"110 m²","desc":"Your own villa with a private pool, garden and open-air dining deck for a truly exclusive stay.","amenities":["Private pool","Garden & deck","2 bedrooms","Butler service","Outdoor dining","Free Wi-Fi"],"photos":["https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1000&q=80","https://images.unsplash.com/photo-1575429198097-0414ec08e8cd?auto=format&fit=crop&w=1000&q=80","https://images.unsplash.com/photo-1582719508461-905c673771fd?auto=format&fit=crop&w=1000&q=80","https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?auto=format&fit=crop&w=1000&q=80"]}],
+  views: [{"key":"sea","label":"Sea View","img":"https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1600&q=80","title":"Wake up to the sea","text":"Open your curtains to endless blue. Sea-view suites and the beachfront deck face the sunrise, with the sound of waves all day."},{"key":"pool","label":"Pool View","img":"https://images.unsplash.com/photo-1575429198097-0414ec08e8cd?auto=format&fit=crop&w=1600&q=80","title":"Poolside calm","text":"A turquoise infinity pool, shaded loungers and a swim-up bar. Rooms around the courtyard open right onto the water."},{"key":"garden","label":"Garden View","img":"https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?auto=format&fit=crop&w=1600&q=80","title":"Tropical garden","text":"Palms, frangipani and winding walkways. Garden rooms and villas are the quietest corner of the resort."},{"key":"sunset","label":"Sunset Deck","img":"https://images.unsplash.com/photo-1520454974749-611b7248ffdb?auto=format&fit=crop&w=1600&q=80","title":"Golden hour on the deck","text":"Evenings are for the sunset deck: soft music, a cold drink and the whole sky turning gold over the water."}]};
+</script>
+<script src="js/config.js"></script>
+<script src="js/panorama.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
